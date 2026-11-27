@@ -45,8 +45,9 @@ def _run_steps(data, penalty, min_len, quantise, use_filter):
     ok = np.array([r["ok"] for r in res_list])
     res = Result(title="Photobleaching steps")
     res.metric("Traces", len(arr), help="Intensity traces analysed.")
-    res.metric("Usable traces", 100 * float(ok.mean()), unit="%", help="Fraction with only downward steps (upward steps mean "
-               "blinking or another spot; those traces are excluded from the histogram).")
+    res.metric("Usable traces", 100 * float(ok.mean()), unit="%",
+               help="Fraction with only downward steps (upward steps mean "
+                    "blinking or another spot; those traces are excluded from the histogram).")
     if unit:
         res.metric("Unit step", unit, "a.u.", "Single-dye intensity: median size of the last step of each trace.")
     res.metric("Mean steps (usable)", float(counts[ok].mean()) if ok.any() else np.nan, help="Mean count per trace.")
