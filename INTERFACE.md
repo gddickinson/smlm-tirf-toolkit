@@ -7,7 +7,7 @@
 | `CLAUDE.md` | Instructions for Claude (conventions, checks) |
 | `ROADMAP.md`, `SESSION_LOG.md` | Plans (Done / Next / Ideas) and dated session entries |
 | `run_web.py` | Starts the local web app on http://127.0.0.1:8271 |
-| `app.sh`, `start.sh`, `stop.sh` | Start/stop the web app in the background (`./app.sh start\|stop\|status\|restart [--port N] [--open]`; pid, port and log in `.run/`, git-ignored); first start creates `.venv` if needed |
+| `app.sh`, `start.sh`, `stop.sh`, `Start.command`, `Stop.command` | Start/stop the web app in the background (`./app.sh start\|stop\|status\|restart [--port N] [--open]`; pid, port and log in `.run/`, git-ignored); first start creates `.venv` if needed; the `.command` files are the macOS double-click versions |
 | `docs/usage_guide.md` | Inputs, key parameters, worked CLI / Python examples |
 | `docs/methods.md` | Per tool: algorithm, assumptions, measured validation, references |
 | `docs/img/` | Screenshots used by the README |
