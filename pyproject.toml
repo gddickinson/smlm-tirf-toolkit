@@ -1,0 +1,26 @@
+[project]
+name = "smlm-tirf-toolkit"
+version = "0.1.0"
+description = "TIRF, single-particle tracking and localisation microscopy: sub-pixel fitting, drift correction, rendering, FRC resolution, clustering, diffusion analysis, photobleaching step counting and DNA-PAINT kinetics."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "George Dickinson" }]
+
+[project.scripts]
+smlmkit = "smlmkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["smlmkit*"]
+
+[tool.setuptools.package-data]
+"smlmkit.web" = ["static/*", "static/**/*"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
